@@ -1,6 +1,6 @@
 pkgname=procps-ng
 pkgver=4.0.5
-pkgrel=1
+pkgrel=2
 pkgdesc="Utilities for monitoring your system and its processes"
 arch=('x86_64')
 url="https://sourceforge.net/projects/procps-ng"
@@ -15,7 +15,10 @@ depends=(
     'ncurses'
     'systemd-libs'
 )
-makepdepensd=('systemd')
+makepdepensd=(
+    'gettext'
+    'systemd'
+)
 options=('!emptydirs')
 source=(https://sourceforge.net/projects/procps-ng/files/Production/${pkgname}-${pkgver}.tar.xz)
 sha256sums=(c2e6d193cc78f84cd6ddb72aaf6d5c6a9162f0470e5992092057f5ff518562fa)
